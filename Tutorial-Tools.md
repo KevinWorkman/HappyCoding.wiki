@@ -1,0 +1,9 @@
+This page mostly contains notes on how I create the tutorial content.
+
+To export a Processing sketch as a gif, first add `saveFrame()` at the end of the `draw()` function. Make sure the frame rate is set to something a gif can handle, like 30.
+
+Then open a command prompt at that directory, and type the following:
+
+    magick convert -delay 1x30 *.tif animation.gif
+
+See also: [this answer](http://stackoverflow.com/questions/22124039/exporting-a-gif-from-a-processing-sketch-w-gif-animation-library) by George Profenza on Stack Overflow.
