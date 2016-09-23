@@ -26,7 +26,7 @@ If you want to contribute a bigger change, or if you want to preview your change
 - Make a change to any file you want, then refresh the page to see that change on your local version.
 - [Create a pull request](https://help.github.com/articles/creating-a-pull-request/) to submit your changes!
 
-This process is pretty easy once you're used to it, but it can be confusing if you've never done it before. So don't hesitate to ask my questions, I'll be happy to help!
+This process is pretty easy once you're used to it, but it can be confusing if you've never done it before. So don't hesitate to ask me questions, I'll be happy to help!
 
 # Stuff to Know
 
@@ -36,7 +36,7 @@ The above covers the basic process, but here are some things to keep in mind:
 
 This site uses [Jekyll](https://jekyllrb.com/) to put everything together, which is a little different than just using HTML. With Jekyll, most of the **content** (stuff like tutorials) is written in [Markdown](https://en.wikipedia.org/wiki/Markdown). For example, [here](https://github.com/KevinWorkman/HappyCoding/blob/gh-pages/tutorials/processing/_posts/2016-06-24-calling-functions.md) is the Markdown file for the [Calling Functions](http://happycoding.io/tutorials/processing/calling-functions) tutorial. So if you want to edit the content of a page, you'll usually be editing Markdown.
 
-However, the **layout** of the page (the page the content sits inside) is specified in nested [layout files](https://github.com/KevinWorkman/HappyCoding/tree/gh-pages/_layouts) that us a combination of HTML and [Liquid](https://shopify.github.io/liquid/) to put together each page. So if you want to edit the layout of the page, you'll probably be editing HTML (or associated CSS or JavaScript) or Liquid.
+However, the **layout** of the page (the page the content sits inside) is specified in nested [layout files](https://github.com/KevinWorkman/HappyCoding/tree/gh-pages/_layouts) that use a combination of HTML and [Liquid](https://shopify.github.io/liquid/) to put together each page. So if you want to edit the layout of the page, you'll probably be editing HTML (or associated CSS or JavaScript) or Liquid.
 
 ## Changes Go Through Me
 
