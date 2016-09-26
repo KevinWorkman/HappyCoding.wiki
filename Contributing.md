@@ -28,6 +28,16 @@ If you want to contribute a bigger change, or if you want to preview your change
 
 This process is pretty easy once you're used to it, but it can be confusing if you've never done it before. So don't hesitate to post a question on [forum.HappyCoding.io](http://forum.HappyCoding.io) or [contact me](http://HappyCoding.io/about/contact.html) directly. I'll be happy to help!
 
+## Issues
+
+If you want to get involved but aren't sure what to do, check out the [issues](https://github.com/KevinWorkman/HappyCoding/issues) page.
+
+## Help Wanted
+
+I'm going to add the [`Help Wanted`](https://github.com/KevinWorkman/HappyCoding/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) label to any issues I think could be pretty easily handled by somebody else. These will be more standalone type things and not require a ton of knowledge about the site, and might not even require much programming. You can [search for the `Help Wanted` label](https://github.com/KevinWorkman/HappyCoding/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) to see a list of these kinds of issues.
+
+Of course, you don't have to limit yourself to `Help Wanted` issues! If you feel like taking on something more difficult, go right ahead!
+
 # Stuff to Know
 
 The above covers the basic process, but here are some things to keep in mind:
