@@ -6,7 +6,7 @@ And since [HappyCoding.io](http://HappyCoding.io) is open-source, you can also s
 
 If you notice a bug or typo, or if you have a request for new features or content, the easiest way to get involved is by submitting an issue on GitHub. Go to [the HappyCoding issues page](https://github.com/KevinWorkman/HappyCoding/issues) and then click the green `New issue` button. This requires a free GitHub account.
 
-If you don't feel like going through GitHub, you can also post on [forum.HappyCoding.io](http://HappyCoding.io). You can also [contact me](http://HappyCoding.io/about/contact.html) directly.
+If you don't feel like going through GitHub, you can also post on [forum.HappyCoding.io](http://forum.HappyCoding.io) or [contact me](http://HappyCoding.io/about/contact.html) directly.
 
 ## Submit Minor Changes
 
@@ -26,7 +26,7 @@ If you want to contribute a bigger change, or if you want to preview your change
 - Make a change to any file you want, then refresh the page to see that change on your local version.
 - [Create a pull request](https://help.github.com/articles/creating-a-pull-request/) to submit your changes!
 
-This process is pretty easy once you're used to it, but it can be confusing if you've never done it before. So don't hesitate to post a question on [forum.HappyCoding.io](http://HappyCoding.io) or [contact me](http://HappyCoding.io/about/contact.html) directly. I'll be happy to help!
+This process is pretty easy once you're used to it, but it can be confusing if you've never done it before. So don't hesitate to post a question on [forum.HappyCoding.io](http://forum.HappyCoding.io) or [contact me](http://HappyCoding.io/about/contact.html) directly. I'll be happy to help!
 
 # Stuff to Know
 
