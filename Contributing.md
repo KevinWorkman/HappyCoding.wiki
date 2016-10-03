@@ -14,7 +14,7 @@ If the change you want to submit is relatively minor (like a typo or a formattin
 
 At the bottom of every page on [HappyCoding.io](http://HappyCoding.io) there is a link to that page's source on GitHub. For example, [here](https://github.com/KevinWorkman/HappyCoding/blob/gh-pages/index.html) is the source for the homepage, or you can find the source [on GitHub](https://github.com/KevinWorkman/HappyCoding) manually.
 
-On a GitHub source page, you can click the edit button (it looks like a pencil in the upper-right corner of the source). This will open an in-browser editor that you can use to submit minor changes.
+On a GitHub source page, you can click the edit button (it looks like a pencil in the upper-right corner of the source). This will open an in-browser editor that you can use to submit minor changes. More info [here](https://help.github.com/articles/editing-files-in-another-user-s-repository/).
 
 ## Submit Bigger Changes
 
