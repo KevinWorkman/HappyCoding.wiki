@@ -28,6 +28,12 @@ If you want to contribute a bigger change, or if you want to preview your change
 
 This process is pretty easy once you're used to it, but it can be confusing if you've never done it before. So don't hesitate to post a question on [forum.HappyCoding.io](http://forum.HappyCoding.io) or [contact me](http://HappyCoding.io/about/contact.html) directly. I'll be happy to help!
 
+## Submit Backgrounds
+
+[HappyCoding.io](http://HappyCoding.io) uses a random background image whenever you load a page. Those images are generated using code, and I'd love other people to contribute their own images (and the source code that generated them)!
+
+If you want to create and contribute your own images and code, see [this wiki article](https://github.com/KevinWorkman/HappyCoding/wiki/Contributing-Backgrounds). This is a pretty reasonable place for a novice to jump in: you don't have to worry about the site's code, just write some standalone code that makes a cool background!
+
 ## Issues
 
 If you want to get involved but aren't sure what to do, check out the [issues](https://github.com/KevinWorkman/HappyCoding/issues) page.
