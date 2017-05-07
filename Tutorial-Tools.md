@@ -6,4 +6,6 @@ Then open a command prompt at that directory, and type the following:
 
     magick convert -delay 1x30 *.tif animation.gif
 
+(Depending on your setup you can drop the `magick` part.)
+
 See also: [this answer](http://stackoverflow.com/questions/22124039/exporting-a-gif-from-a-processing-sketch-w-gif-animation-library) by George Profenza on Stack Overflow.
