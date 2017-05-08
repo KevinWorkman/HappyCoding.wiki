@@ -8,4 +8,10 @@ Then open a command prompt at that directory, and type the following:
 
 (Depending on your setup you can drop the `magick` part.)
 
+To create a delay at the first frame:
+
+```
+convert -delay 5x1 000.png -loop 1 -delay 1x2 *.png output.gif
+```
+
 See also: [this answer](http://stackoverflow.com/questions/22124039/exporting-a-gif-from-a-processing-sketch-w-gif-animation-library) by George Profenza on Stack Overflow.
