@@ -24,4 +24,4 @@ If you are familiar with GitHub, then you need to do three things:
 
 - Upload your images to the [/images/backgrounds/](https://github.com/KevinWorkman/HappyCoding/tree/gh-pages/images/backgrounds) directory.
 - Upload your code to the [/images/backgrounds/code/](https://github.com/KevinWorkman/HappyCoding/tree/gh-pages/images/backgrounds/code) directory.
-- Modify [/js/background-randomizer.js](https://github.com/KevinWorkman/HappyCoding/blob/gh-pages/js/background-randomizer.js) so that the `backgrounds` array contains links to your image and code files.
+- Modify [/js/main.js](https://github.com/KevinWorkman/HappyCoding/blob/gh-pages/js/main.js) so that the `backgrounds` array contains links to your image and code files.
