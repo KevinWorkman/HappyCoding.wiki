@@ -6,7 +6,7 @@ To export a Processing sketch as a gif, first add `saveFrame()` at the end of th
 
 Then open a command prompt at that directory, and type the following:
 
-    magick convert -delay 1x30 *.tif animation.gif
+    magick convert -delay 1x30 *.png animation.gif
 
 (Depending on your setup you can drop the `magick` part.)
 
