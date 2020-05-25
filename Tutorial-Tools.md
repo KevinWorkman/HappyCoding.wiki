@@ -23,5 +23,11 @@ See also: [this answer](http://stackoverflow.com/questions/22124039/exporting-a-
 ## Reduce Gif Size
 
 ```
+magick convert -delay 1x30 *.png -coalesce -colors 16 -layers Optimize output.gif
+```
+
+## Everything
+
+```
 magick convert -delay 1x1 001.png -delay 1x2 *.png -delay 1x1 999.png -coalesce -resize 600x325 -colors 16 -layers Optimize output.gif
 ```
