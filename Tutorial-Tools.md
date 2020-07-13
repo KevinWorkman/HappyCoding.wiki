@@ -31,3 +31,9 @@ magick convert -delay 1x30 *.png -coalesce -colors 16 -layers Optimize output.gi
 ```
 magick convert -delay 1x1 001.png -delay 1x2 *.png -delay 1x1 999.png -coalesce -resize 600x325 -colors 16 -layers Optimize output.gif
 ```
+
+## Convert Image Frames to Movie (with mp3)
+
+```
+ffmpeg -r 30 -f image2 -s 1200x800 -i f-10-r/%04d.tga -i out/song.mp3 -vcodec libx264 -crf 25 -pix_fmt yuv420p output.mp4
+```
