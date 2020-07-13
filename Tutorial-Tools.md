@@ -37,3 +37,5 @@ magick convert -delay 1x1 001.png -delay 1x2 *.png -delay 1x1 999.png -coalesce 
 ```
 ffmpeg -r 30 -f image2 -s 1200x800 -i f-10-r/%04d.tga -i out/song.mp3 -vcodec libx264 -crf 25 -pix_fmt yuv420p output.mp4
 ```
+
+More info [here](https://hamelot.io/visualization/using-ffmpeg-to-convert-a-set-of-images-into-a-video/).
