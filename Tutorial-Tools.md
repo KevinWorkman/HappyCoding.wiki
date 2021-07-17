@@ -1,4 +1,4 @@
-This page mostly contains notes on how I create the tutorial content.
+This page contains notes on how I create some of the tutorial content.
 
 ## Export as Gif
 
@@ -39,3 +39,8 @@ ffmpeg -r 30 -f image2 -s 1200x800 -i f/%04d.tga -i song.mp3 -vcodec libx264 -cr
 ```
 
 More info [here](https://hamelot.io/visualization/using-ffmpeg-to-convert-a-set-of-images-into-a-video/).
+
+## Fonts
+
+- https://yal.cc/r/20/pixelfont/
+- https://www.pixilart.com/
