@@ -14,6 +14,7 @@ gem install jekyll-redirect-from
 gem install jekyll-sitemap
 gem install jemoji
 gem install webrick
+gem install wdm
 ```
 
 **Step 5:** Open a command line to the `HappyCoding` directory, and run the local server:
