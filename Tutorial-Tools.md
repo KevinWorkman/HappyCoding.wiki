@@ -44,3 +44,9 @@ More info [here](https://hamelot.io/visualization/using-ffmpeg-to-convert-a-set-
 
 - https://yal.cc/r/20/pixelfont/
 - https://www.pixilart.com/
+
+## 16x10 Videos
+
+- Record video at 2560x1600
+- Export 1920x1080, has bars on side
+- `ffmpeg -i input.mp4 -vf "crop=1728:1080" output.mp4`
