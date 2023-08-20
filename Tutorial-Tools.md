@@ -4,21 +4,18 @@ This page contains notes on how I create some of the tutorial content.
 
 - Create new video
 - `Import Clips...`
-  - `grid-logo-start`
   - `animated-square-logo-intro`
   - raw
   - `grid-logo-end`
 - To clip: don't drag from yellow ends, move red diamond and hit `c`
 - Tip: Don't scroll zoom, use `+` and `-` buttons
 - Add each
-- Clip `grid-logo-start` one second long
-- Clip `animated-square-logo-intro` at 7 seconds (1 second for `grid-logo-start`, 6 seconds for `animated-square-logo-intro`)
+- Clip `animated-square-logo-intro` at 6 seconds
 - Clip raw to eliminate the first few seconds (leave a few seconds to clip because transitions require deleted space)
 - Transitions -> Random -> Centered here -> Apply (this is why you need the deleted clipping)
 - Clip last few seconds of raw (again, leave a few seconds to clip)
-- Add `grid-logo-end`, clip the first second or so off
+- Add `grid-logo-end`, clip to the first few seconds
 - Transitions -> Random -> Centered here -> Apply
-- Clip `grid logo-end` after the last second
 - Assemble -> three dot menu -> Export -> H.264/MP4 -> Start
 
 ## Export as Gif
